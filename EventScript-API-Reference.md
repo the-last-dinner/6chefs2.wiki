@@ -1,8 +1,10 @@
+#制御系
 ##sequence
 逐次処理
 
     "type":"sequence",
     "action":[action1, action2, ...]
+
 ##spawn
 並列処理
 
@@ -19,17 +21,17 @@
 
 ######アイテム所持
 
-    "item":[itemID1(string), itemID2(string), ...]
+    "item":["itemID1", "itemID2", ...]
 
 ######アイテム装備
 
-    "equip":[itemID1(string), itemID2(string), ...]
+    "equip":["itemID1", "itemID2", ...]
 
 ######イベント
 
     "event":[
-      [mapID1(string), eventID1(string)],
-      [mapID2(string), eventID2(string)],
+      ["mapID1", "eventID1"],
+      ["mapID2", "eventID2"],
       ...
     ]
 
@@ -38,3 +40,33 @@
 ######トロフィ
 
 ##callEvent
+他のイベントを発動
+
+    "type":"callEvent",
+    "eventID":"eventID"
+
+別ファイルにあるイベントを発動したい場合は
+
+    "type":"callEvent",
+    "className":"ファイル名",
+    "eventID":"eventID"
+
+`ファイル名`には`.json`を含めない。
+`eventID`は数字じゃなくても大丈夫
+
+#キャラクター系
+##changeDirection
+向きを変える
+
+    "type":"changeDirection",
+    "direction":"向き"
+
+`向き`は
+
+|上|左|下|右|
+|---|---|---|---|
+|UP|LEFT|DOWN|RIGHT|
+のように指定する
+
+##charaWalk
+##charaWalkTo
