@@ -63,6 +63,10 @@
 
     "trophy":["trophyID1", "trophyID2", ...]
 
+1つのトロフィーのみを参照したい場合は以下のように省略できる
+
+    "trophy":"trophyID1"
+
 ##callEvent
 他のイベントを発動
 
