@@ -82,6 +82,13 @@
 `ファイル名`には`.json`を含めない。
 `eventID`は数字じゃなくても大丈夫
 
+##repeat
+繰り返し処理
+
+    "type":"repeat",
+    "times":回数,
+    "action":[action1, action2, ...]
+
 #キャラクター系
 ##changeDirection
 向きを変える
@@ -97,4 +104,23 @@
 のように指定する
 
 ##charaWalk
+向き、歩数を指定して歩行
+
+    "type":"charaWalk",
+    "direction","向き",
+    "steps":歩数
+
+速度を変えたい場合
+
+    "speed":倍率
+
+後ろ向きに歩かせる場合
+
+    "option":"back"
+
+を追加で指定
+
 ##charaWalkTo
+指定座標へ歩行
+
+    "type":""
