@@ -1,4 +1,4 @@
-# DebugConfig.jsonの設定について
+**DebugConfig.jsonの設定について**
 
 基本はfalseで何も起きないが、trueにすることで特定の動作をする。
 
@@ -23,7 +23,10 @@ false >> 暗号化されたデータでゲームを実行
 ## crypt_trigger
 
 true >> ゲーム起動時(StartUpScene)にて、イベントスクリプト, CSV, セーブデータの暗号化を行う。
-**暗号化完了後、このフラグはfalseに自動変更される。**
+
+ - **plain_dataがtrueでないと暗号化は発動しない。**
+
+ - **暗号化完了後、crypt_triggerとplain_dataはfalseに自動変更される。**
 
 ## DebugConfigの開発デフォルト状態
 
@@ -35,7 +38,17 @@ true >> ゲーム起動時(StartUpScene)にて、イベントスクリプト, CS
         "crypt_trigger":false
     }
 
-## DebugConfigのリリースデフォルト状態
+## DebugConfigのリリース前暗号化起動状態
+
+    {
+        "stats":false,
+        "debug_mask":false,
+        "invincible_mode":false,
+        "plain_data":true,
+        "crypt_trigger":true
+    }
+
+## DebugConfigのリリース状態
 
     {
         "stats":false,
