@@ -123,4 +123,7 @@
 ##charaWalkTo
 指定座標へ歩行
 
-    "type":""
+    "type":"charaWalkTo",
+    "x":x座標,
+    "y":y座標,
+    "speed":倍率
