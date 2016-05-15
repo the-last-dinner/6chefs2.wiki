@@ -1,9 +1,8 @@
 `config/CommonEvent.json` について
 
 ## 概要
-CommonEventScriptのincludeファイルを登録できる
-
-使いたいチャプターの指定をする (ローディング時間節約のため)
+ - CommonEventScriptのincludeファイルを登録できる
+ - 使いたいチャプターの指定をする (ローディング時間節約のため)
 
 ## 構文
 `config/CommonEvent.json`の記述例
