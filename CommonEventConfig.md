@@ -18,8 +18,6 @@ CommonEventScriptのincludeファイルを登録できる
       },
       {
         "name":"Equipment", // ファイル名
-        "chapter":{
-          "all":true　// 全部の章で読み込む
-        }
+        // chapterがない場合は全Chapterで読み込む
       }
     ]
