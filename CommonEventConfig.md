@@ -5,7 +5,8 @@ CommonEventScriptのincludeファイルを登録できる
 使いたいチャプターの指定をする (ローディング時間節約のため)
 
 ## 構文
-`config/CommonEvent.json`
+`config/CommonEvent.json`の記述例
+
     [
       {
         "name":"CommonEvent", // ファイル名
