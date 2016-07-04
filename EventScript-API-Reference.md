@@ -134,6 +134,6 @@
 ```json
 {
     "type":"giveItem",
-    "charaID": 7
+    "charaID": "7"
 }
 ```
