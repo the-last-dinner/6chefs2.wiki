@@ -127,3 +127,13 @@
     "x":x座標,
     "y":y座標,
     "speed":倍率
+
+#フラグ系
+##giveItem
+現在の主人公のitemを指定のキャラに渡す
+```json
+{
+    "type":"giveItem",
+    "charaID": 7
+}
+```
