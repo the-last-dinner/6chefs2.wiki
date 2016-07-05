@@ -134,7 +134,7 @@ ex) ダイゴローからシュカへアイテム渡し
 ```json
 {
     "type":"giveItem",
-    "fromCharaID" "5",
+    "fromCharaID": "5",
     "toCharaID": "7"
 }
 ```
