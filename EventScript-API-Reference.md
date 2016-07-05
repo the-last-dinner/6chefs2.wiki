@@ -130,10 +130,19 @@
 
 #フラグ系
 ##giveItem
-現在の主人公のitemを指定のキャラに渡す
+ex) ダイゴローからシュカへアイテム渡し
 ```json
 {
     "type":"giveItem",
-    "charaID": "7"
+    "fromCharaID" "5",
+    "toCharaID": "7"
+}
+```
+現在の主人公からアイテムを渡す場合は、`fromCharaID`を省略してもいい
+ex) 現在の主人公のアイテムをシュカに渡す
+```json
+{
+    "type":"giveItem",
+    "toCharaID": "7"
 }
 ```
