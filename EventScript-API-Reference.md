@@ -132,6 +132,20 @@
 
 ---
 
+#マップオブジェクト系
+##setMovable
+指定されたオブジェクトを押せるようにしたり押せないようにしたりする
+```json
+{
+    "type":"setMovable",
+    "objID":"102",
+    "movable":true
+}
+```
+`"movable":false`で押せなくなる
+
+---
+
 #フラグ系
 ##giveItem
 ex) ダイゴローからシュカへアイテム渡し
