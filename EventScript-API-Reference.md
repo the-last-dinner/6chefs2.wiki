@@ -1,6 +1,10 @@
 # 目次
-
-[制御系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#id-制御系)
+- [制御系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#制御系)
+- [キャラクター系](#キャラクター系)
+- [マップオブジェクト系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#マップオブジェクト系)
+- [フラグ系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#フラグ系)
+- [敵系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#敵系)
+- [Scene系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#Scene系)
 
 # 制御系
 ## sequence
@@ -125,7 +129,7 @@
 
 ---
 
-#キャラクター系
+# キャラクター系
 ## changeDirection
 向きを変える
 ```json
