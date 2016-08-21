@@ -1,11 +1,27 @@
 # 目次
 - [制御系](#制御系)
  - [sequence](#sequence)
+ - [spawn](#spawn)
+ - [if](#if)
+  - [アイテム所持](#アイテム所持)
+  - [アイテム装備](#アイテム装備)
+  - [イベント](#イベント)
+  - [フラグ](#フラグ)
+  - [友好度](#友好度)
+  - [トロフィ](#トロフィ)
+ - callEvent
 - [キャラクター系](#キャラクター系)
+ - [changeDirection](#changeDirection)
+ - [charaWalk](#charaWalk)
+ - [charaWalkTo](#charaWalkTo)
 - [マップオブジェクト系](#マップオブジェクト系)
+ - [setMovable](#setMovable)
 - [フラグ系](#フラグ系)
+ - [giveItem](#giveItem)
 - [敵系](#敵系)
+ - [createEnemy](#createEnemy)
 - [Scene系](#Scene系)
+ - [infoAssert](#infoAssert)
 
 # 制御系
 ## sequence
