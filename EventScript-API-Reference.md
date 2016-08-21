@@ -1,10 +1,10 @@
 # 目次
-- [制御系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#制御系)
+- [制御系](#制御系)
 - [キャラクター系](#キャラクター系)
-- [マップオブジェクト系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#マップオブジェクト系)
-- [フラグ系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#フラグ系)
-- [敵系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#敵系)
-- [Scene系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#Scene系)
+- [マップオブジェクト系](#マップオブジェクト系)
+- [フラグ系](#フラグ系)
+- [敵系](#敵系)
+- [Scene系](#Scene系)
 
 # 制御系
 ## sequence
