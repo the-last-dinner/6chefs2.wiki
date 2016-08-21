@@ -1,3 +1,6 @@
+# 目次
+
+[制御系](https://github.com/TeamLS/6chefs2/wiki/EventScript-API-Reference#id-制御系)
 
 # 制御系
 ## sequence
@@ -232,3 +235,15 @@ ex) 現在の主人公のアイテムをシュカに渡す
 |3|Perfect Random|完全にランダムに動く|
 |4|Scouter|移動経路オブジェクトに沿って移動し、主人公を見つけ次第Chaserに切り替える|
 |5|Chaser|主人公がいる位置に当たり判定を躱しながら最短距離向かう|
+
+---
+
+# Scene系
+## infoAssert
+デバッグログを出す
+```json
+{
+  "type": "infoAssert",
+  "text": "未来ずら〜"
+}
+```
