@@ -1,139 +1,177 @@
-#制御系
-##sequence
+# 制御系
+## sequence
 逐次処理
+```
+{
+  "type":"sequence",
+  "action":[action1, action2, ...]
+}
+```
 
-    "type":"sequence",
-    "action":[action1, action2, ...]
 
-##spawn
+## spawn
 並列処理
-
+```
+{
     "type":"spawn",
-    "action":[action1, action2, ...]    
-##if
-条件分岐
+    "action":[action1, action2, ...]
+}
+```
 
+
+## if
+条件分岐
+```
+{
     "type":"if",
     "condition":[cond1, cond2, ...],
     "action":[action1, action2, ...]
-
+}
+```
 `"condition":[cond1, cond2, ...]`に判定したい内容を記述する
 
-######アイテム所持
+##### アイテム所持
 アイテムを所持しているかどうか
+```
+  "item":["itemID1", "itemID2", ...]
+```
 
-    "item":["itemID1", "itemID2", ...]
-
-######アイテム装備
+##### アイテム装備
 アイテムを装備しているかどうか
+```
+  "equip":["itemID1", "itemID2", ...]
+```
 
-    "equip":["itemID1", "itemID2", ...]
-
-######イベント
+##### イベント
 指定のイベントを見ているかどうか
-
-    "event":[
-      ["mapID1", "eventID1"],
-      ["mapID2", "eventID2"],
+```
+  "event":[
+    ["mapID1", "eventID1"],
+    ["mapID2", "eventID2"],
       ...
-    ]
+  ]
+```
 
-######フラグ
+##### フラグ
 イベントのステータス(フラグ)が特定の値と一致しているかを判断
-
-    "flg":[
-      ["mapID1", "eventID1", status1],
-      ["mapID2", "eventID2", status2],
-      ...
-    ]
+```
+  "flg":[
+    ["mapID1", "eventID1", status1],
+    ["mapID2", "eventID2", status2],
+    ...
+  ]
+```
 自分自身のフラグのみを参照したい場合は以下のように省略できる
+```
+  "flg":status1
+```
 
-    "flg":status1
-
-######友好度
+##### 友好度
 指定のキャラの友好度が指定の値であるかどうか
+```
+  "status":[
+    ["charaID1", status1],
+    ["charaID2", status2],
+    ...
+  ]
+```
 
-    "status":[
-      ["charaID1", status1],
-      ["charaID2", status2],
-      ...
-    ]
-######トロフィ
+##### トロフィ
 指定のトロフィーを獲得済みかどうか
-
-    "trophy":["trophyID1", "trophyID2", ...]
+```
+  "trophy":["trophyID1", "trophyID2", ...]
+```
 
 1つのトロフィーのみを参照したい場合は以下のように省略できる
+```
+  "trophy":"trophyID1"
+```
 
-    "trophy":"trophyID1"
 
-##callEvent
+## callEvent
 他のイベントを発動
-
-    "type":"callEvent",
-    "eventID":"eventID"
+```json
+{
+  "type":"callEvent",
+  "eventID":"eventID"
+}
+```
 
 別ファイルにあるイベントを発動したい場合は
-
-    "type":"callEvent",
-    "className":"ファイル名",
-    "eventID":"eventID"
-
-`ファイル名`には`.json`を含めない。
+```json
+{
+  "type":"callEvent",
+  "className":"ファイル名",
+  "eventID":"eventID"
+}
+```
+ファイル名には`.json`を含めない。
 `eventID`は数字じゃなくても大丈夫
+
 
 ##repeat
 繰り返し処理
-
-    "type":"repeat",
-    "times":回数,
-    "action":[action1, action2, ...]
+```json
+{
+  "type":"repeat",
+  "times":"(int)回数",
+  "action":[action1, action2, ...]
+}
+```
 
 ---
 
 #キャラクター系
-##changeDirection
+## changeDirection
 向きを変える
-
-    "type":"changeDirection",
-    "direction":"向き"
-
-`向き`は
-
+```json
+{
+  "type":"changeDirection",
+  "direction":"向き"
+}
+```
+向きは
 |上|左|下|右|
 |---|---|---|---|
 |UP|LEFT|DOWN|RIGHT|
 のように指定する
 
-##charaWalk
+## charaWalk
 向き、歩数を指定して歩行
-
-    "type":"charaWalk",
-    "direction","向き",
-    "steps":歩数
+```json
+{
+  "type":"charaWalk",
+  "direction","向き",
+  "steps":"(int)歩数"
+}
+```
 
 速度を変えたい場合
-
-    "speed":倍率
+```
+  "speed":倍率
+```
 
 後ろ向きに歩かせる場合
-
-    "option":"back"
-
+```
+  "option":"back"
+```
 を追加で指定
 
-##charaWalkTo
+## charaWalkTo
 指定座標へ歩行
-
-    "type":"charaWalkTo",
-    "x":x座標,
-    "y":y座標,
-    "speed":倍率
+```
+{
+  "type":"charaWalkTo",
+  "x":x座標,
+  "y":y座標,
+  "speed":倍率
+}
+```
 
 ---
 
-#マップオブジェクト系
-##setMovable
+# マップオブジェクト系
+## setMovable
 指定されたオブジェクトを押せるようにしたり押せないようにしたりする
 ```json
 {
@@ -146,8 +184,8 @@
 
 ---
 
-#フラグ系
-##giveItem
+# フラグ系
+## giveItem
 ex) ダイゴローからシュカへアイテム渡し
 ```json
 {
@@ -156,7 +194,7 @@ ex) ダイゴローからシュカへアイテム渡し
     "toCharaID": "7"
 }
 ```
-現在の主人公からアイテムを渡す場合は、`fromCharaID`を省略してもいい  
+現在の主人公からアイテムを渡す場合は、`fromCharaID`を省略してもいい
 ex) 現在の主人公のアイテムをシュカに渡す
 ```json
 {
@@ -167,8 +205,8 @@ ex) 現在の主人公のアイテムをシュカに渡す
 
 ---
 
-#敵系
-##createEnemy
+# 敵系
+## createEnemy
 ```json
 {
     "type":"createEnemy",
@@ -176,8 +214,8 @@ ex) 現在の主人公のアイテムをシュカに渡す
     "charaID": "キャラクターID",
     "direction": "向き",
     "movePattern": "追跡アルゴリズムの種類ID",
-    "times": 消えるまでに必要なマップ移動回数,
-    "speed": スピード倍率,
+    "times": "(int) 消えるまでに必要なマップ移動回数",
+    "speed": "(float?) スピード倍率",
     "pathID": "最初に目指す移動経路オブジェクトID"
 }
 ```
