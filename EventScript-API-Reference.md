@@ -1,3 +1,4 @@
+
 # 制御系
 ## sequence
 逐次処理
@@ -111,7 +112,7 @@
 
 ## repeat
 繰り返し処理
-```json
+```
 {
   "type":"repeat",
   "times":"(int)回数",
