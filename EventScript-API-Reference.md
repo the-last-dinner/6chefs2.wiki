@@ -9,7 +9,7 @@
   - [フラグ](#フラグ)
   - [友好度](#友好度)
   - [トロフィ](#トロフィ)
- - callEvent
+ - [callEvent](#callEvent)
 - [キャラクター系](#キャラクター系)
  - [changeDirection](#changeDirection)
  - [charaWalk](#charaWalk)
