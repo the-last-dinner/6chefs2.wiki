@@ -77,7 +77,42 @@ createEnemyというイベントに設定値として、objID, charaID, enemyID,
 }
 ```
 ## 再帰バリデーション
+### オブジェクト
+再帰的にrequireとmemberを指定できる
 
+testEventはhogeとpogeのメンバーを持てて、hogeは必須である。
+
+pogeは文字列か整数でなけれなならなく
+
+hogeは文字列のメンバーhageを必須とするオブジェクトでなければならない例
+```
+{
+  "events": {
+    "testEvent": {
+      "require": ["hoge"],
+      "member": {
+        "poge": ["string", "int"],
+        "hoge": [{
+          "require": ["hage"],
+          "member": {
+            "hage": ["string"]
+          }
+        }]
+      }
+    }
+  }
+}
+```
+### 配列
+"memberName": [rule1, rule2, ....]
+
+["string"] -> 要素の全てが文字列の要素数任意の配列(要素が1つの場合は要素数任意の配列)
+
+["string", "int"] -> 要素数が2で順番に文字列、整数の配列 (要素が2つ以上だとそれに応じた要素の型の並びとなる)
+
+```
+"memberName": [["string"], "string"] // 文字列の配列か文字列のどちらかであればいい
+```
 
 ## enums
 独自で列挙型のルールを作ることができる。
