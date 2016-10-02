@@ -1,8 +1,31 @@
-EventScriptValidatorの説明をここに書く予定です
+EventScriptValidator.jsonの書き方
 
-# Resouces/config/EventScriptValidator.json
+`Resouces/config/EventScriptValidator.json`
+
 簡単な例->バリデーションルール->enumでバリデーションルール追加->応用例
-の順で書いて行く
+
+# 概要
+ファイルの中身はenumsセクションとeventsセクションに分かれる。
+```
+{
+  "enums": {
+    // 独自バリデーション定義
+  },
+  "events": {
+    // イベントごとのバリデーション設定
+  }
+}
+```
+
+# バリデーションルール
+| 指定方法 | バリデーション内容 |
+|:-----------|:------------|
+|object||
+|array||
+|||
+|||
+|||
+|||
 
 ## enums
 独自で列挙型のルールを作ることができる。
