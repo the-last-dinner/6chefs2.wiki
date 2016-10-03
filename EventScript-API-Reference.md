@@ -22,6 +22,8 @@
  - [createEnemy](#createEnemy)
 - [Scene系](#Scene系)
  - [infoAssert](#infoAssert)
+- [Camera系](#Camera系)
+ - [setCamera](#setCamera)
 
 # 制御系
 ## sequence
@@ -268,3 +270,18 @@ ex) 現在の主人公のアイテムをシュカに渡す
   "text": "未来ずら〜"
 }
 ```
+
+---
+
+# Camera系
+## setCamera
+カメラが追従するオブジェクトを設定する
+```json
+{
+  "type": "setCamera",
+  "objID": "100"
+}
+```
+
+objIDに"hero"は設定できない。  
+その代わり、objIDを指定しなかった場合は主人公が設定される
